@@ -1,0 +1,20 @@
+LIBRARY user32.dll
+EXPORTS
+GetAsyncKeyState
+GetCursorPos
+ScreenToClient
+GetClientRect
+WindowFromDC
+GetForegroundWindow
+GetAncestor
+CreateWindowExA
+DefWindowProcA
+RegisterClassA
+GetMessageA
+TranslateMessage
+DispatchMessageA
+RegisterRawInputDevices
+GetRegisteredRawInputDevices
+GetRawInputData
+GetRawInputBuffer
+wsprintfA

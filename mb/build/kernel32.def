@@ -1,0 +1,25 @@
+LIBRARY kernel32.dll
+EXPORTS
+LoadLibraryA
+GetProcAddress
+GetModuleHandleA
+GetModuleFileNameA
+GetSystemDirectoryA
+CreateThread
+Sleep
+VirtualProtect
+K32EnumProcessModules
+GetCurrentProcess
+GetPrivateProfileStringA
+WritePrivateProfileStringA
+QueryPerformanceCounter
+QueryPerformanceFrequency
+CreateFileA
+WriteFile
+CloseHandle
+DisableThreadLibraryCalls
+GetTickCount
+GetCurrentThreadId
+TlsAlloc
+TlsGetValue
+TlsSetValue
